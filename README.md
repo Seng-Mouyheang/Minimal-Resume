@@ -1,12 +1,12 @@
-## 📄 Minimal Resume Web Application
-A minimal resume web application that displays my professional profile, skills, and experience using Handlebars templating features.
-The application demonstrates advanced Handlebars implementation with:
+## 📄 Minimal Resume Website
+A minimal resume web application that displays my profile, skills, and education using Handlebars templating features.
+The application demonstrates Handlebars implementation with:
   - Template rendering with dynamic context data
   - Reusable view partials
   - Section-based organization
   - Handlebars helper function
 
-This project was created as part of a university assignment and focuses on building an Express.js application utilizing Handlebars' full feature set as the view engine.
+This project was created as part of a university assignment and focuses on building an Express.js application utilizing Handlebars' feature set as the view engine.
 
 ### 🛠️ Development Tools:
 HTML / CSS / Node.js / Express.js / Handlebars (HBS) / VS Code
