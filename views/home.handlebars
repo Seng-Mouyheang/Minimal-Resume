@@ -1,0 +1,27 @@
+<section class="home-container">
+  <div class="home-content">
+    <span class="badge">Available for Work</span>
+    <h1>I'm <span class="gradient-text">{{name}}</span></h1>
+    <h2>{{title}}</h2>
+    <p>{{subtitle}}</p>
+    <div class="button-container">
+      <a href="/contact" class="button-main">Get in Touch</a>
+      <a href={{link}} target="_blank" class="button-second">View Resume</a>
+    </div>
+  </div>
+</section>
+
+{{#section "styles"}}
+<style>
+  .home-container { min-height: 80vh; display: flex; align-items: center; }
+  .badge { background: rgba(56, 189, 248, 0.1); color: #38bdf8; padding: 5px 12px; border-radius: 20px; font-size: 0.8rem; font-weight: bold; border: 1px solid #38bdf8; }
+  .home-content h1 { font-size: 4rem; margin: 1rem 0; }
+  .home-content h2 { font-size: 1.8rem; color: white; }
+  .gradient-text { background: linear-gradient(90deg, #38bdf8, #818cf8); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+  .button-container { margin-top: 2.5rem; display: flex; gap: 1rem; }
+  .button-main { background: #38bdf8; color: black; padding: 0.8rem 2rem; border-radius: 8px; font-weight: bold; text-decoration: none; transition: background 0.3s; }
+  .button-main:hover { background: #00a2e7; }
+  .button-second { border: 1px solid #334155; color: white; padding: 0.8rem 2rem; border-radius: 8px; text-decoration: none; transition: background 0.3s; }
+  .button-second:hover { background: #2a313d; }
+</style>
+{{/section}}

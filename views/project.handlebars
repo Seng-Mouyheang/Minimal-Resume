@@ -1,0 +1,35 @@
+<section class="project-container">
+  <h1 class="title">My Simple Projects</h1>
+
+  <div class="grid">
+    {{#each projects}}
+      <div class="item">
+        <div>
+          <h3>{{title}}</h3>
+          <p>{{description}}</p>
+          <div class="external">
+            <div class="tags">
+              {{#each tech}} <span>#{{this}}</span> {{/each}}
+            </div>
+            <a href={{link}} target="_blank">↗</a>
+          </div>
+        </div>
+      </div>
+    {{/each}}
+  </div>
+</section>
+
+{{#section "styles"}}
+<style>
+  .project-container { padding: 4rem 0 1rem 0; }
+  .title { color: white;  text-align: center; margin-bottom: 3rem; }
+  .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
+  .item { background: #1e293b; border: 1px solid #334155; border-radius: 24px; padding: 2rem; transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); color: #94a3b8; }
+  .item h3 { color: white; margin-top: 0; }
+  .item:hover { border-color: #38bdf8; transform: scale(1.02); }
+  .external { display: flex; justify-content: space-between; align-items: flex-end; margin-top: 1rem; }
+  .tags span { font-size: 0.8rem; color: #38bdf8; margin-right: 8px; }
+  .external a { font-size: 1.5rem; color: white; text-decoration: none; transition: color 0.2s; }
+  .external a:hover { color: #38bdf8; }
+</style>
+{{/section}}

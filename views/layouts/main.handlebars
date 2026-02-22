@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/x-icon" href="img/icon.svg">
+  <title>Mini Resume</title>
+  <style>
+    body { background-color: #0f172a; color: white; font-family: 'Inter', sans-serif; margin: 0; line-height: 1.6;}
+    .container { max-width: 75%; margin: 0 auto; padding: 0 2rem;}
+    header { position: sticky; top: 0; z-index: 50; font-family: 'Playfair Display', serif; background-color: rgba(15, 23, 42, 0.8); backdrop-filter: blur(10px); margin: 0 auto; padding: 1rem 1.5rem; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #334155; }
+    .logo { cursor: pointer; text-decoration: none; margin-left: 3rem; font-size: 1.5rem; font-weight: 700; color: white; transition: color 0.2s; }
+    header a:hover { color:  #38bdf8; }
+    nav { display: flex; gap: 2rem; margin-right: 3rem; text-transform: uppercase;letter-spacing: 0.1em; }
+    nav a { color: white; text-decoration: none; transition: color 0.2s; cursor: pointer; }
+    footer { text-align: center; padding: 2rem 0; color: white; }
+  </style>
+  
+  {{{_sections.styles}}}
+</head>
+
+<body>
+  {{> header}}
+  
+  <main class="container">
+    {{{body}}}
+  </main>
+  
+  {{> footer}}
+</body>
+</html>
